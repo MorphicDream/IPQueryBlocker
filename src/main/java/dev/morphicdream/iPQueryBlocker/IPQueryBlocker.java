@@ -35,7 +35,6 @@ public class IPQueryBlocker extends Plugin implements Listener {
         loadConfig();
         getProxy().getPluginManager().registerListener(this, this);
         getProxy().getPluginManager().registerCommand(this, new IPBanCommand(this));
-        getProxy().getPluginManager().registerCommand(this, new HubCommand(this));
     }
 
     /**
