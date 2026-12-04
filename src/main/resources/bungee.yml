@@ -1,0 +1,4 @@
+name: IPQueryBlocker
+version: '1.0'
+main: dev.morphicdream.iPQueryBlocker.IPQueryBlocker
+author: MorphicDream
